@@ -1,8 +1,8 @@
-2026-12-25 01:24 更新成功：316 条可用接口，56/56 个频道有源，耗时 159 秒
+2026-12-25 10:43 更新成功：310 条可用接口，56/56 个频道有源，耗时 157 秒
 
-[OK] https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt  条目426 命中37
-[OK] https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/bbxx365_lite.txt  条目7599 命中3211
+[OK] https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt  条目422 命中35
+[OK] https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/bbxx365_lite.txt  条目7599 命中3213
 [OK] https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/itv.m3u  条目189 命中95
-[OK] https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u  条目1226 命中192
+[OK] https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u  条目1226 命中191
 
 无源频道：无
